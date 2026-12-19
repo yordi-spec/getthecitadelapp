@@ -143,12 +143,13 @@
     innercitadel: "https://citadelapp.greatstoic.com/?c=instagram-innercitadel",
     thegreatstoic1: "https://citadelapp.greatstoic.com/?c=instagram-thegreatstoic1",
     // Pinterest @thegreatstoic: same as Instagram, the buttons are meant to work.
-    pinterest: "https://citadelapp.greatstoic.com/?c=pinterest-thegreatstoic"
+    pinterest: "https://citadelapp.greatstoic.com/?c=pinterest-thegreatstoic",
+    // Friend gift link (see /gift below).
+    gift: "https://citadelapp.greatstoic.com/?c=gift"
   };
   // /gift (Yordi, 2026-12-19): the link inside the friend gift that Lifetime buyers send during the
   // Christmas and New Year sale. It arrives in WhatsApp, iMessage or a DM, so the buttons are meant to work
-  // (like Instagram). Its own Linkrunner link ("?c=gift") goes into LINKRUNNER once it exists in Linkrunner;
-  // until then the buttons go straight to the stores, and visits still count as account "gift".
+  // (like Instagram). Its own Linkrunner link is "?c=gift" (created 2026-12-19).
   var INSTAGRAM = { innercitadel: 1, thegreatstoic1: 1, pinterest: 1, gift: 1 };
   var account = location.pathname.split("/").join("").toLowerCase();
   var trackedLink = LINKRUNNER[account];
